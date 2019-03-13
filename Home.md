@@ -11,3 +11,5 @@
 ![Demo application](https://media.giphy.com/media/28HvTGKfBYIYwmjDHb/giphy.gif)         ![WhatsBook](https://media.giphy.com/media/1jaIC1yKNaikPyktaU/giphy.gif)
 ## Indexes
 * [Setup](https://github.com/4face-studi0/MaterialBottomBar/wiki/Setup)
+* [Getting started](https://github.com/4face-studi0/MaterialBottomBar/wiki/Getting-started)
+* [MaterialBottomAppBar](https://github.com/4face-studi0/MaterialBottomBar/wiki/MaterialBottomAppBar)
