@@ -15,3 +15,4 @@
 * [MaterialBottomDrawerLayout](https://github.com/4face-studi0/MaterialBottomBar/wiki/MaterialBottomDrawerLayout)
 * [MaterialBottomAppBar](https://github.com/4face-studi0/MaterialBottomBar/wiki/MaterialBottomAppBar)
 * [Navigation extension](https://github.com/4face-studi0/MaterialBottomBar/wiki/Navigation-extension)
+* [Some tips](https://github.com/4face-studi0/MaterialBottomBar/wiki/Some-tips)
