@@ -123,3 +123,55 @@
       
       See `ViewPropertyAnimator.withEndAction`
 ## Panels
+* ### `setPanel`
+   Set a new `MaterialPanel` to `MaterialBottomDrawerLayout.panels`, other panels with the same `id` will be removed.
+
+   `MaterialPanel` is typealias of `AbsMaterialPanel`
+
+   For set a `MaterialDrawer` use `MaterialBottomDrawerLayout.drawer]`
+   #### params
+   * `materialPanel` 
+
+      The `MaterialPanel` to add`
+   * `id` 
+
+      the ID to assign to the `materialPanel`
+* ### `removePanel`
+   Remove a `MaterialPanel` from `MaterialBottomDrawerLayout.panels` and its relative `AbsMaterialPanel.panelView` from the layout.
+   #### params
+   * `id`
+   
+      the ID of the `MaterialPanel` to remove
+* ### `openDrawer`
+   Open a `PanelView` with ID `MaterialBottomDrawerLayout.drawerPanelId`
+
+   See `openPanel`
+* ### `openPanel`
+   Open a `PanelView` with the given `id`
+
+   See `MaterialBottomDrawerLayout.grabPanel`
+
+   See `MaterialBottomDrawerLayout.flyBar`
+   #### params
+   * `id`
+      
+      the ID of the `MaterialPanel` to open
+* ### `closeDrawer`
+   See `MaterialBottomDrawerLayout.closePanel`
+* ### `closePanel`
+   Close the current open or grabbed `PanelView`
+
+### Extensions
+* ### `set( id: Int, materialPanel: MaterialPanel )`
+* ### `doOnPanelState`
+   Execute a `callback` when a `MaterialPanel` changes its `Fly` state. It sets `MaterialBottomDrawerLayout.panelStateChangeListener`
+   #### params
+   * `callback: PanelStateChangeListener`
+* ### `doOnPanelOpen`
+   Execute a `callback` when a `MaterialPanel` changes its `Fly` state from `Fly.BOTTOM`. It sets `MaterialBottomDrawerLayout.panelOpenStateChangeListener`
+   #### params
+   * `callback: PanelChangeListener`
+* ### `doOnPanelClose`
+   Execute a `callback` when a `MaterialPanel` changes its `Fly` state to `Fly.BOTTOM`. It sets `MaterialBottomDrawerLayout.panelCloseStateChangeListener`
+   #### params
+   * `callback: PanelChangeListener`
